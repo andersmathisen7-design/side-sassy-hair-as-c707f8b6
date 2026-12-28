@@ -1,0 +1,13 @@
+# Sassy Hair AS
+
+- Bransje: Frisering og barbering
+- Sted: Moss
+- E-post: info@sassyhair.org
+
+## Tjenester
+
+- Klipp og frisering: Klipp og frisering hos en frisørsalong i Moss.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
